@@ -1,0 +1,11 @@
+Future<String> taiDuLieuNguoiDung(int id) async {
+ print('Dang tai du lieu nguoi dung $id...');
+ await Future.delayed(Duration(seconds: 2)); // gia lap do tre mang
+ return 'Nguoi dung #$id: Nguyen Van A';
+}
+void main() async {
+ print('Bat dau chuong trinh');
+ final ketQua = await taiDuLieuNguoiDung(7);
+ print(ketQua);
+ print('Ket thuc chuong trinh');
+}
